@@ -27,7 +27,7 @@ DEVICES = [
 ]
 
 async def query_device(device_name, transport):
-    community_string = f"colo01/{device_name}"
+    community_string = f"DemoColo-01/{device_name}"
     
     # Standard base metadata profiles
     target_oids = [
@@ -82,7 +82,7 @@ async def main():
     # Bind network channel to local Snmpsim responder UDP loopback listener port
     transport = await UdpTransportTarget.create(('127.0.0.1', 1161))
     
-    print(f"\nScanning 'colo01' environment... Gathering telemetry across 61 unique devices...\n")
+    print(f"\nScanning 'DemoColo-01' environment... Gathering telemetry across 61 unique devices...\n")
     print(f"{'DEVICE CONTEXT':<20} | {'HOSTNAME':<25} | {'SERIAL / TAG':<18} | {'HARDWARE DESCRIPTION'}")
     print("-" * 115)
     
