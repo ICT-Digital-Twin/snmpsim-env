@@ -1,2 +1,0 @@
-RacTypeEnum: 1
-MACAddress: 00:11:22:33:44:55
